@@ -1,0 +1,4 @@
+build a url sorting using express and mongodb
+>Post/shorturl/accept a long url and return a shortend url
+Get/shortid Redirect to the original URL ancement access count.
+PATCH/shortid Allow updating the long URL or access count
